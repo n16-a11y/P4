@@ -21,8 +21,8 @@ const colors = {
   red: '#B33F3F',
 };
 
-const sans = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-const mono = "'JetBrains Mono', 'Courier New', monospace";
+const sans = "'Times New Roman', Times, Georgia, serif";
+const mono = "'Times New Roman', Times, Georgia, serif";
 
 export default function App() {
   const [activeProject, setActiveProject] = useState(null);
