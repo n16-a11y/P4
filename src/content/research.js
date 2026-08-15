@@ -5,13 +5,11 @@
 export const research = [
   {
     title: 'What survives when a mangrove forest becomes a shrimp pond',
-    status: 'M.Sc. thesis, ongoing',
     desc: "Four coastal unions in the historic Chakaria Sundarbans, where shrimp aquaculture has steadily replaced mangrove forest. The question this thesis asks: once an ecosystem service is lost, can a nature-based intervention bring it back, or does the landscape settle into a new, poorer equilibrium? Applies the IPCC SREX/AR5 risk framework and a Coastal Flood Hazard Index, with Random Forest land-use classification in Google Earth Engine and a three-stage participatory rural appraisal weighing four nature-based solutions, including integrated mangrove aquaculture and tidal river management.",
-    tags: ['Google Earth Engine', 'IPCC risk framework', 'Participatory appraisal'],
+    tags: ['Google Earth Engine', 'Participatory appraisal'],
   },
   {
     title: 'A depth signature hiding in 368 groundwater samples',
-    status: 'Targeting journal publication',
     desc: "Twenty-seven water chemistry parameters, stratified by season and aquifer depth, across coastal and delta Bangladesh. Statistical testing surfaced a pattern that hadn't been isolated this cleanly before: seasonal effects on water chemistry are strong near the surface and fade with depth, a signature with real implications for how deep a well needs to be drilled before seasonal variation stops being the dominant risk.",
     tags: ['Python / SciPy', 'Non-parametric statistics', 'Aquifer stratification'],
   },
@@ -26,11 +24,5 @@ export const research = [
     status: 'Conference publication, ICWFM 2023',
     desc: "An early study of bioswales, retention ponds, permeable pavement, and vegetated drainage corridors as a complement to Dhaka's conventional stormwater network, written before blue-green infrastructure became the default recommendation it is now. It's the direct research basis for the nature-based solutions tool below.",
     tags: ['Conference publication', 'Blue-green infrastructure'],
-  },
-  {
-    title: 'Putting a number on what a wetland is worth',
-    status: 'Satkhira, Khulna, Bagerhat, Chakaria & Pekua',
-    desc: "Coastal ecosystems provide services that rarely show up on a balance sheet until they're gone. This work built a spatial ecosystem service valuation approach across five coastal districts, an attempt to make the economic case for conservation legible to the people who actually decide land use. Methodology details to follow.",
-    tags: ['Ecosystem valuation', 'Coastal Bangladesh'],
   },
 ];
