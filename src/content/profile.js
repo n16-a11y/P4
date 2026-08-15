@@ -11,14 +11,14 @@ export const profile = {
   heroAccentLine: 'I design for it.',
 
   heroIntro:
-    "Research Assistant at BUET, modeling how Bangladesh's rivers, aquifers, and cities absorb, resist, and adapt to water, from groundwater chemistry to Dhaka's storm drains.",
+    "Civil & Environmental Engineer working at the intersection of water, environment, spatial analysis and sustainable development.I turn environmental and infrastructure problems into structured analysis, practical insights and visual solutions.",
 
   bridgeText:
     "Most of my work sits at the point where a field observation becomes a number, and a number becomes a decision. The studies below are where that happens.",
 
   aboutParagraphs: [
-    "I'm a Civil and Environmental Engineering graduate from the Military Institute of Science and Technology, now a Research Assistant in the Department of Civil Engineering at BUET, working on hydrological and environmental data analysis for water resources management and sustainable development.",
-    "I've also supported training and technical content development for a World Bank-funded project strengthening environmental and social capacity building in Bangladesh, through CERM-BUET, and completed CERM-BUET and World Bank training in applying GIS, drones, and AI to ESIA preparation and reporting.",
+    "I'm a Civil and Environmental Engineering graduate from the Military Institute of Science and Technology.",
+    "I am experienced in applying engineering and analytical tools to real-world environmental and infrastructure problems, with additional exposure to World Bank-related environmental and social risk management initiatives.",
   ],
 
   skills: [
