@@ -127,10 +127,9 @@ function Eyebrow({ children, light }) {
   return (
     <div style={{
       display: 'inline-flex', alignItems: 'center', gap: 8,
-      fontFamily: mono, fontSize: 11.5, letterSpacing: '0.1em', fontWeight: 700,
+      fontFamily: mono, fontSize: 14, letterSpacing: '0.1em', fontWeight: 700,
       color: light ? '#AEC0F5' : colors.blueDark, textTransform: 'uppercase',
     }}>
-      <span style={{ width: 16, height: 1.5, background: light ? '#AEC0F5' : colors.blueDark, display: 'inline-block' }} />
       {children}
     </div>
   );
