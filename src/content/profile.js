@@ -4,7 +4,7 @@
 
 export const profile = {
   name: 'Nafisa Zareen Noor',
-  eyebrow: 'Civil & environmental engineer, Dhaka',
+  eyebrow: 'Civil & environmental engineer',
 
   // The big hero statement. Use \n for a line break.
   heroLines: ['Water finds', 'its own way.'],
