@@ -16,13 +16,13 @@ export const research = [
   {
     title: 'Reconstructing a flood from other people\u2019s photographs',
     status: 'HEC-HMS modeling, R Shiny tools',
-    desc: "Dhaka has almost no gauge data for its worst waterlogging events. So the question became: can a flood be measured after the fact from what residents happened to photograph? A companion R Shiny application reconstructs flood depth for a major 2025 waterlogging event from photographic evidence and elevation data, borrowing depth-estimation methods from citizen-science hydrology. Alongside it, thirteen sub-basins of Dhaka are modeled in HEC-HMS to test how much of that flooding a bio-retention retrofit could realistically have prevented.",
+    desc: "Dhaka has almost no gauge data for its worst waterlogging events. So the question became: can a flood be measured after the fact from what residents happened to photograph? A companion R Shiny application reconstructs flood depth for a major 2026 waterlogging event from photographic evidence and elevation data, borrowing depth-estimation methods from citizen-science hydrology.",
     tags: ['HEC-HMS', 'R Shiny', 'Citizen science hydrology'],
   },
   {
     title: 'Betting on green infrastructure before it was the obvious answer',
     status: 'Conference publication, ICWFM 2023',
-    desc: "An early study of bioswales, retention ponds, permeable pavement, and vegetated drainage corridors as a complement to Dhaka's conventional stormwater network, written before blue-green infrastructure became the default recommendation it is now. It's the direct research basis for the nature-based solutions tool below.",
+    desc: "An early study of bioswales, retention ponds, permeable pavement, and vegetated drainage corridors as a complement to Dhaka's conventional stormwater network, written before blue-green infrastructure became the default recommendation it is now.",
     tags: ['Conference publication', 'Blue-green infrastructure'],
   },
 ];
