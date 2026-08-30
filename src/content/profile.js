@@ -29,7 +29,7 @@ export const profile = {
   ],
 
   email: 'nafisacharu16@gmail.com',
-  location: 'Mohammadpur, Dhaka',
+  location: 'Dhaka, Bangladesh',
 
   // Path to your photo. See README for how to swap this file.
   photo: '/photo.png',
