@@ -5,7 +5,7 @@
 export const research = [
   {
     title: 'What survives when a mangrove forest becomes a shrimp pond',
-    desc: "Four coastal unions in the historic Chakaria Sundarbans, where shrimp aquaculture has steadily replaced mangrove forest. The question this thesis asks: once an ecosystem service is lost, can a nature-based intervention bring it back, or does the landscape settle into a new, poorer equilibrium? Applies the IPCC SREX/AR5 risk framework and a Coastal Flood Hazard Index, with Random Forest land-use classification in Google Earth Engine and a three-stage participatory rural appraisal weighing four nature-based solutions, including integrated mangrove aquaculture and tidal river management.",
+    desc: "Coastal unions in the historic Chakaria Sundarbans, where shrimp aquaculture has steadily replaced mangrove forest. The question this thesis asks: once an ecosystem service is lost, can a nature-based intervention bring it back, or does the landscape settle into a new, poorer equilibrium? Applies the with Random Forest land-use classification in Google Earth Engine and a three-stage participatory rural appraisal to assess nature-based solutions.",
     tags: ['Google Earth Engine', 'Participatory appraisal'],
   },
   {
